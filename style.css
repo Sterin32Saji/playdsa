@@ -221,3 +221,7 @@ footer a { color: var(--muted); }
   .row, .crate, .phone, .chip { animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Store button that isn't live yet ("App Store · coming soon"). */
+.btn[aria-disabled="true"] { opacity: 0.65; cursor: default; box-shadow: none; }
+.btn[aria-disabled="true"]:hover { transform: none; box-shadow: none; }
